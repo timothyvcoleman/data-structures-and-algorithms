@@ -1,0 +1,33 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments & packaging
+venv/
+.venv/
+env/
+.env
+dist/
+build/
+*.egg-info/
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows & Linux system files
+Thumbs.db
+Desktop.ini
+*~
+
+# IDEs & Editors
+.vscode/
+.idea/
+*.swp
+*.swo
